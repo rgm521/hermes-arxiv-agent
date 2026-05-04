@@ -1,17 +1,49 @@
+# 虚拟环境
+.venv/
+.venv_wsl/
+venv/
+env/
+
+# Python 缓存
 __pycache__/
 *.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
 
+# 论文 PDF 文件（太大）
 papers/
 
+# 运行时数据
 papers_record.xlsx
-papers_record.csv
-
-viewer/favorites.json
-new_papers.json
-pending_llm_ids.txt
-cronjob_prompt.generated.txt
-.deploy_mode
-
 crawled_ids.txt
+pending_llm_ids.txt
+new_papers.json
+feishu_output.json
+viewer/papers_data.json
+.deploy_mode
+cronjob_prompt.generated.txt
 
-.gitignore
+# 含 API 密钥的文件
+send_feishu_test.py
+get_chat_id.py
+send_feishu_chatid.py
+
+# 调试/临时文件
+*.session
+*.session.json
+check_*.py
+create_cron.py
+reset_data.py
+cron_setup.sh
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
